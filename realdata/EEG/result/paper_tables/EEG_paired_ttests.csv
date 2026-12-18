@@ -1,0 +1,6 @@
+Baseline,AUC p-value,ACC p-value
+Vectorized LASSO,<0.001,0.0087
+RGD,<0.001,0.0013
+HOOI initialization,<0.001,0.0609
+IRTGD-dense,<0.001,<0.001
+ScaledGD,<0.001,<0.001

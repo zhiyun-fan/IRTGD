@@ -1,0 +1,7 @@
+Method,Selected rank,Test MSE,Test MAE
+IRTGD,"(4,4,4)",0.4877,0.5579
+RGD,"(4,4,4)",0.5118,0.5931
+IRTGD-dense,"(2,2,2)",0.5593,0.6209
+ScaledGD,"(4,4,4)",0.5122,0.5760
+HOOI initialization,"(3,3,3)",0.5375,0.6301
+Vectorized LASSO,---,0.5291,0.6060
